@@ -1,0 +1,25 @@
+/*
+style.css
+Eilis Kramer 2/25/2026, though I had some small help from my phone ai I did a 
+simple glow effect on my paragraph
+*/
+
+body {
+  background-color: #353542;
+}
+
+h2 {
+	font-family: Rockwell;
+	color: #e8e8e8;
+}
+
+p {
+  font-size: 30pt;
+  color: #e8e8e8 ;
+  text-shadow: 0 0 5px#ffffff;
+}
+
+ol {
+	color: #e8e8e8 ;
+	font-size: 40pt;
+}
